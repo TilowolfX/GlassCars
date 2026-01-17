@@ -1,0 +1,76 @@
+:root{
+    --color-Verde: #068341
+    --color-letraSubtitulo: #122942
+    --color-letraTitulo: #132a44
+    --color-imagenes: #1c908f
+    --color-fondo: #fefefe
+    --color-letrafondo: #525c63
+}
+/* Header navBar */
+.logo-nav {
+    width: 150px;
+    height: auto;
+}
+
+.nav {
+    color: var(--color-letraTitulo);
+
+}
+/* Top Bar*/
+
+.test {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.banner-container {
+    width: 100%; /* Ancho del banner */
+    max-width: 100%;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    /*border-radius: 10px;*/
+    overflow: hidden; /* Oculta el texto que se sale */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.banner-text {
+    font-size: 2em;
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap; /* Evita que el texto se divida en líneas */
+    animation: move-text 20s linear infinite; /* Aplica la animación */
+}
+
+.banner-text span {
+    color: #4CAF50; /* Color para el texto secundario */
+}
+
+/* Definición de la animación */
+@keyframes move-text {
+    0% {
+        transform: translateX(100%); /* Inicia fuera a la derecha */
+    }
+    100% {
+        transform: translateX(-100%); /* Termina fuera a la izquierda */
+    }
+}
+
+
+/* Efecto de rebote (opcional) */
+/*
+@keyframes move-text-bounce {
+    0% { transform: translateX(100%); }
+    50% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+.banner-text {
+    animation: move-text-bounce 10s infinite alternate;
+}
+*/

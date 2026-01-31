@@ -61,7 +61,10 @@
         transform: translateX(-100%); /* Termina fuera a la izquierda */
     }
 }
-
+body{
+    background: #1C908F;
+background: linear-gradient(180deg, rgba(28, 144, 143, 1) 0%, rgba(254, 254, 254, 1) 50%, rgba(28, 144, 143, 1) 100%);
+}
 
 /* Efecto de rebote (opcional) */
 /*

@@ -16,7 +16,13 @@
     color: var(--color-letraTitulo);
 
 }
+section {
+    margin-bottom: 50px; /* Separa la sección de la siguiente */
+}
+
+
 /* Top Bar*/
+
 
 .test {
     font-family: Arial, sans-serif;
